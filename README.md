@@ -24,7 +24,7 @@
 ### 1. Clone & Setup
 
 ```bash
-git clone https://github.com/yourusername/telegram-crypto-bot.git
+git clone https://github.com/klmtzz/telegram-crypto-bot.git
 cd telegram-crypto-bot
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
